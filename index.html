@@ -1,0 +1,689 @@
+<!doctype html>
+<html lang="en" data-accent="amber">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#06070b">
+  <meta name="description" content="B. Akshay — First-year AI &amp; ML diploma student at Government Institute of Electronics, Secunderabad. C programmer, project builder, and hackathon participant.">
+  <title>B. Akshay — AI &amp; ML Student · C Programmer</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <a class="skip-link" href="#mainContent">Skip to content</a>
+
+  <!-- Layered Atmospheric Background -->
+  <div class="bg-atmosphere" aria-hidden="true">
+    <div class="bg-glow bg-glow-primary"></div>
+    <div class="bg-glow bg-glow-secondary"></div>
+    <div class="bg-grid"></div>
+  </div>
+  <canvas id="bg-canvas" aria-hidden="true"></canvas>
+
+  <!-- Scroll Progress Hairline -->
+  <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+  <!-- Top Navigation -->
+  <header class="site-header" id="topHeader">
+    <nav class="wrap nav-bar" aria-label="Primary navigation">
+      <a class="brand" href="#home">
+        <span class="brand-mark">A</span>
+        <span class="brand-text">B. AKSHAY</span>
+      </a>
+
+      <div class="nav-links" id="navLinks">
+        <a href="#home" data-nav="home" class="active">Overview</a>
+        <a href="#about" data-nav="about">About</a>
+        <a href="#skills" data-nav="skills">Toolkit</a>
+        <a href="#work" data-nav="work">Projects</a>
+        <a href="#journey" data-nav="journey">Journey</a>
+        <a href="#awards" data-nav="awards">Certificates</a>
+        <a href="#contact" data-nav="contact">Contact</a>
+      </div>
+
+      <div class="nav-actions">
+        <button class="cmd-trigger" id="cmdTrigger" type="button" aria-label="Open quick jump menu" title="Quick Jump (Ctrl+K)">
+          <span>Jump</span><kbd>⌘K</kbd>
+        </button>
+        <div class="accent-switcher" role="group" aria-label="Theme accent">
+          <button class="accent-dot active" data-set-accent="amber" aria-label="Amber accent" title="Signal Amber"></button>
+          <button class="accent-dot" data-set-accent="cyan" aria-label="Cyan accent" title="Cyber Cyan"></button>
+          <button class="accent-dot" data-set-accent="emerald" aria-label="Emerald accent" title="Studio Emerald"></button>
+        </div>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="navLinks">
+          <span></span><span></span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <main id="mainContent">
+    <!-- HERO -->
+    <section class="hero-section" id="home">
+      <div class="wrap hero-grid">
+        <div class="hero-copy reveal">
+          <div class="eyebrow">
+            <span class="eyebrow-line"></span>
+            <span>GIOE SECUNDERABAD · AI &amp; ML · 2026</span>
+          </div>
+
+          <h1 class="hero-title">
+            Building <span class="text-gradient">real logic</span><br>
+            from the ground up.<br>
+            <span class="hero-name-outline">I'm B. Akshay.</span>
+          </h1>
+
+          <p class="hero-lead">
+            A first-year AI &amp; ML diploma student at Government Institute of Electronics, Secunderabad, focused on mastering C programming, problem-solving, and intelligent systems.
+          </p>
+
+          <p class="hero-sub">
+            I don't want to just memorize syntax. I want to understand how systems work underneath, build functional projects, and keep raising my own standard.
+          </p>
+
+          <div class="hero-cta">
+            <a class="btn btn-primary" href="#work">
+              <span>Explore Projects &amp; Live Lab</span>
+              <span>↗</span>
+            </a>
+            <a class="btn btn-ghost" href="#awards">
+              <span>View Certificates</span>
+              <span>→</span>
+            </a>
+          </div>
+
+          <div class="hero-metrics" role="list" aria-label="Verified highlights">
+            <div class="metric-item" role="listitem">
+              <strong>50+</strong>
+              <span>C Programs</span>
+            </div>
+            <div class="metric-item" role="listitem">
+              <strong>5+</strong>
+              <span>C Projects</span>
+            </div>
+            <div class="metric-item" role="listitem">
+              <strong>3+</strong>
+              <span>Hackathons</span>
+            </div>
+            <div class="metric-item" role="listitem">
+              <strong>4</strong>
+              <span>Certificates</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Interactive Logic Core Console with Live Run -->
+        <div class="hero-console-wrap reveal">
+          <div class="console-card" id="heroConsole">
+            <div class="console-bar">
+              <div class="console-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="console-tabs" role="tablist" aria-label="Profile views">
+                <button class="console-tab active" role="tab" aria-selected="true" data-tab="c-core">01_c_core.c</button>
+                <button class="console-tab" role="tab" aria-selected="false" data-tab="aiml">02_aiml.md</button>
+                <button class="console-tab" role="tab" aria-selected="false" data-tab="profile">03_profile.json</button>
+              </div>
+              <button class="run-btn" id="runConsoleBtn" type="button">▶ Run</button>
+            </div>
+
+            <div class="console-body">
+              <pre class="console-pane active" data-pane="c-core"><code><span class="tk-cm">// Foundation: structured logic in C</span>
+<span class="tk-kw">#include</span> <span class="tk-str">&lt;stdio.h&gt;</span>
+
+<span class="tk-kw">int</span> <span class="tk-fn">main</span>(<span class="tk-kw">void</span>) {
+  <span class="tk-kw">const char</span> *student = <span class="tk-str">"B. Akshay"</span>;
+  <span class="tk-kw">int</span> programs = <span class="tk-num">50</span>;   <span class="tk-cm">// 50+ practiced</span>
+  <span class="tk-kw">int</span> projects = <span class="tk-num">5</span>;    <span class="tk-cm">// 5+ substantial</span>
+  <span class="tk-kw">int</span> hackathons = <span class="tk-num">3</span>;  <span class="tk-cm">// 3+ events</span>
+
+  <span class="tk-fn">printf</span>(<span class="tk-str">"%s :: Think -> Build -> Repeat\n"</span>, student);
+  <span class="tk-kw">return</span> <span class="tk-num">0</span>;
+}</code></pre>
+
+              <pre class="console-pane" data-pane="aiml"><code><span class="tk-cm"># Current Learning Track</span>
+
+- <span class="tk-kw">Program:</span> Diploma in AI &amp; ML (Year 1)
+- <span class="tk-kw">Institute:</span> Government Institute of
+  Electronics, Secunderabad
+- <span class="tk-kw">Focus:</span>
+  * Core AI concepts &amp; real-world uses
+  * Data patterns &amp; ML workflows
+  * Web interfaces (HTML, CSS, JS)
+- <span class="tk-kw">Mindset:</span> Curiosity, consistency, honest progress</code></pre>
+
+              <pre class="console-pane" data-pane="profile"><code>{
+  <span class="tk-str">"name"</span>: <span class="tk-str">"B. Akshay"</span>,
+  <span class="tk-str">"status"</span>: <span class="tk-str">"Open to learning"</span>,
+  <span class="tk-str">"featured_projects"</span>: [
+    <span class="tk-str">"Number Guessing Game"</span>,
+    <span class="tk-str">"Matrix Calculator"</span>
+  ],
+  <span class="tk-str">"recent_hackathon"</span>: <span class="tk-str">"AI for Development 2026"</span>,
+  <span class="tk-str">"certificates"</span>: <span class="tk-num">4</span>
+}</code></pre>
+
+              <div class="console-output" id="consoleOutput" hidden>
+                <div class="out-head">TERMINAL OUTPUT</div>
+                <pre id="consoleOutputText"></pre>
+              </div>
+            </div>
+
+            <div class="console-footer">
+              <span>STATUS: OPEN TO LEARNING</span>
+              <span class="console-cursor">_</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section class="section" id="about">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span>01 — THE PERSON BEHIND THE CODE</span></div>
+          <h2 class="section-title">More than a list of technologies.</h2>
+          <p class="section-desc">
+            I'm a first-year AI &amp; ML diploma student at Government Institute of Electronics, Secunderabad. My journey is about building strong fundamentals and using them to create things that work.
+          </p>
+        </div>
+
+        <div class="about-grid">
+          <article class="surface-card about-narrative reveal">
+            <p>
+              My programming foundation is in C. I've practiced more than 50 programs and built over five substantial C projects, including a Number Guessing Game and a Matrix Calculator.
+            </p>
+            <p>
+              I've also participated in more than three hackathons. Those experiences push me to think beyond a classroom problem, work within constraints, and learn by making.
+            </p>
+            <p>
+              Right now, I'm focused on strengthening my programming logic while exploring Artificial Intelligence and Machine Learning. I value curiosity, consistency, and honest progress.
+            </p>
+            <div class="about-actions">
+              <a class="btn btn-primary" href="#work">See what I've built ↗</a>
+            </div>
+          </article>
+
+          <aside class="surface-card specs-card reveal" aria-label="Quick profile facts">
+            <div class="spec-row">
+              <span class="spec-key">Institution</span>
+              <span class="spec-val">Govt. Institute of Electronics, Secunderabad</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Current Focus</span>
+              <span class="spec-val">Diploma in AI &amp; Machine Learning (1st Year)</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Core Language</span>
+              <span class="spec-val">C Programming · 50+ practice programs</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Build Record</span>
+              <span class="spec-val">5+ substantial C projects</span>
+            </div>
+            <div class="spec-row">
+              <span class="spec-key">Hackathons</span>
+              <span class="spec-val">3+ collaborative hackathon events</span>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SKILLS / TOOLKIT -->
+    <section class="section" id="skills">
+      <div class="wrap">
+        <div class="section-head head-split reveal">
+          <div>
+            <div class="eyebrow"><span class="eyebrow-line"></span><span>02 — CAPABILITIES IN PROGRESS</span></div>
+            <h2 class="section-title">My learning toolkit.</h2>
+            <p class="section-desc">
+              A realistic snapshot of the areas I'm working in. I'm continuously improving these skills through coursework, practice, and projects.
+            </p>
+          </div>
+          <div class="filter-group" role="tablist" aria-label="Filter skills">
+            <button class="filter-btn active" data-filter="all">All (6)</button>
+            <button class="filter-btn" data-filter="code">Code &amp; Web</button>
+            <button class="filter-btn" data-filter="ai">AI &amp; Logic</button>
+            <button class="filter-btn" data-filter="team">Collaboration</button>
+          </div>
+        </div>
+
+        <div class="skills-grid" id="skillsGrid">
+          <article class="surface-card skill-card reveal" data-cat="code">
+            <div class="skill-top">
+              <span class="skill-badge">C</span>
+              <span class="skill-tag">FOUNDATION</span>
+            </div>
+            <h3>C Programming</h3>
+            <p>Variables, operators, decisions, loops, arrays, strings, and structured problem-solving practice.</p>
+          </article>
+
+          <article class="surface-card skill-card reveal" data-cat="ai">
+            <div class="skill-top">
+              <span class="skill-badge">AI</span>
+              <span class="skill-tag">EXPLORING</span>
+            </div>
+            <h3>Artificial Intelligence</h3>
+            <p>Learning core AI ideas and exploring how intelligent systems can support real applications.</p>
+          </article>
+
+          <article class="surface-card skill-card reveal" data-cat="ai">
+            <div class="skill-top">
+              <span class="skill-badge">ML</span>
+              <span class="skill-tag">FOUNDATIONS</span>
+            </div>
+            <h3>Machine Learning</h3>
+            <p>Building foundations in data, patterns, model concepts, and practical ML workflows.</p>
+          </article>
+
+          <article class="surface-card skill-card reveal" data-cat="code">
+            <div class="skill-top">
+              <span class="skill-badge">WEB</span>
+              <span class="skill-tag">INTERFACE</span>
+            </div>
+            <h3>Web Development</h3>
+            <p>Creating responsive interfaces with HTML, CSS, and JavaScript.</p>
+          </article>
+
+          <article class="surface-card skill-card reveal" data-cat="ai">
+            <div class="skill-top">
+              <span class="skill-badge">LOG</span>
+              <span class="skill-tag">PROBLEM SOLVING</span>
+            </div>
+            <h3>Logical Thinking</h3>
+            <p>Breaking complex tasks into smaller steps and improving through iterative practice.</p>
+          </article>
+
+          <article class="surface-card skill-card reveal" data-cat="team">
+            <div class="skill-top">
+              <span class="skill-badge">TEAM</span>
+              <span class="skill-tag">HACKATHONS</span>
+            </div>
+            <h3>Hackathons &amp; Teamwork</h3>
+            <p>Participating in collaborative challenges and learning to communicate ideas under constraints.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJECTS + UPGRADED INTERACTIVE LAB -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span>03 — SELECTED WORK</span></div>
+          <h2 class="section-title">Small beginnings. <span class="text-gradient">Real logic.</span></h2>
+          <p class="section-desc">
+            Verified work from my C programming journey. Project descriptions are kept strictly factual—no unverified claims or invented features.
+          </p>
+        </div>
+
+        <div class="projects-grid">
+          <article class="surface-card project-card reveal">
+            <div class="project-meta">
+              <span class="project-id">PROJECT / 001</span>
+              <span class="project-glyph">?</span>
+            </div>
+            <h3>Number Guessing Game</h3>
+            <p>A C-based interactive game built around number input, comparisons, conditional logic, and repeated attempts. A practical way to apply core programming concepts.</p>
+            <div class="tag-row">
+              <span>C</span><span>Conditionals</span><span>Loops</span><span>Logic</span>
+            </div>
+            <button class="demo-link" data-open-lab="guess">Try interactive web simulation ↓</button>
+          </article>
+
+          <article class="surface-card project-card reveal">
+            <div class="project-meta">
+              <span class="project-id">PROJECT / 002</span>
+              <span class="project-glyph">▦</span>
+            </div>
+            <h3>Matrix Calculator</h3>
+            <p>A matrix-focused C project that applies two-dimensional arrays and nested iteration to perform structured calculations on matrix data.</p>
+            <div class="tag-row">
+              <span>C</span><span>2D Arrays</span><span>Nested Loops</span><span>Math</span>
+            </div>
+            <button class="demo-link" data-open-lab="matrix">Try interactive web simulation ↓</button>
+          </article>
+
+          <article class="surface-card project-card project-placeholder reveal">
+            <div class="project-meta">
+              <span class="project-id">PROJECT / 003</span>
+              <span class="project-glyph">⌘</span>
+            </div>
+            <h3>More C Projects <em class="placeholder-badge">Pending Docs</em></h3>
+            <p>Part of a collection of 5+ substantial C projects. Individual titles and feature descriptions will be added once their exact details are documented.</p>
+            <div class="tag-row">
+              <span>C Programming</span><span>Project Collection</span>
+            </div>
+          </article>
+
+          <article class="surface-card project-card reveal">
+            <div class="project-meta">
+              <span class="project-id">PRACTICE / 004</span>
+              <span class="project-glyph">∞</span>
+            </div>
+            <h3>50+ C Programs</h3>
+            <p>A growing practice archive covering programming fundamentals, logic building, and implementation of concepts through code.</p>
+            <div class="tag-row">
+              <span>Practice</span><span>Fundamentals</span><span>Problem Solving</span>
+            </div>
+          </article>
+        </div>
+
+        <!-- Upgraded Interactive Logic Lab -->
+        <div class="surface-card lab-shell reveal" id="logicLab">
+          <div class="lab-header">
+            <div>
+              <span class="eyebrow-mini">INTERACTIVE LOGIC LAB · V2</span>
+              <h3 class="lab-title">Test the core logic in your browser</h3>
+              <p class="lab-note">Web simulations built to demonstrate the logic behind my C projects.</p>
+            </div>
+            <div class="lab-tabs" role="tablist" aria-label="Interactive project demos">
+              <button class="lab-tab active" role="tab" aria-selected="true" data-lab="guess">Number Guessing Game</button>
+              <button class="lab-tab" role="tab" aria-selected="false" data-lab="matrix">Matrix Calculator (2×2 / 3×3)</button>
+            </div>
+          </div>
+
+          <!-- Demo 1: Number Guessing Game -->
+          <div class="lab-pane active" data-lab-pane="guess">
+            <div class="guess-layout">
+              <div class="guess-controls">
+                <div class="guess-range-row">
+                  <label for="guessRange">Max Range:</label>
+                  <select id="guessRange">
+                    <option value="50">1 – 50</option>
+                    <option value="100" selected>1 – 100</option>
+                    <option value="200">1 – 200</option>
+                  </select>
+                  <button class="btn btn-sm" id="guessReset" type="button">New Target</button>
+                </div>
+
+                <form class="guess-form" id="guessForm">
+                  <input type="number" id="guessInput" min="1" max="100" placeholder="Enter your guess..." required aria-label="Enter your number guess">
+                  <button class="btn btn-primary" type="submit">Check Guess</button>
+                </form>
+
+                <div class="guess-feedback" id="guessFeedback" aria-live="polite">
+                  Pick a number between 1 and 100. Binary search optimal bound: ≤ 7 moves.
+                </div>
+
+                <div class="guess-stats">
+                  <span>Attempts: <strong id="guessAttempts">0</strong></span>
+                  <span>Optimal Bound: <strong id="guessOptimal">7</strong></span>
+                  <span>Last Check: <strong id="guessCondition">—</strong></span>
+                </div>
+
+                <div class="guess-history" id="guessHistory" aria-label="Guess history"></div>
+              </div>
+
+              <div class="guess-code">
+                <div class="code-caption">C Logic Pattern (`while` + `if / else if`)</div>
+                <pre><code>while (guess != target) {
+  attempts++;
+  if (guess &lt; target)      printf("Too low");
+  else if (guess &gt; target) printf("Too high");
+  else                     printf("Matched!");
+}</code></pre>
+              </div>
+            </div>
+          </div>
+
+          <!-- Demo 2: Matrix Calculator (2x2 & 3x3 + Determinant) -->
+          <div class="lab-pane" data-lab-pane="matrix">
+            <div class="matrix-toolbar">
+              <div class="matrix-ops">
+                <button class="btn btn-sm size-btn active" data-size="2" type="button">2×2</button>
+                <button class="btn btn-sm size-btn" data-size="3" type="button">3×3</button>
+                <span class="toolbar-sep" aria-hidden="true"></span>
+                <button class="btn btn-sm op-btn active" data-op="add" type="button">A + B</button>
+                <button class="btn btn-sm op-btn" data-op="sub" type="button">A − B</button>
+                <button class="btn btn-sm op-btn" data-op="mul" type="button">A × B</button>
+                <button class="btn btn-sm op-btn" data-op="trans" type="button">Transpose(A)</button>
+                <button class="btn btn-sm op-btn" data-op="det" type="button">det(A)</button>
+              </div>
+              <button class="btn btn-sm" id="matrixRandom" type="button">Randomize</button>
+            </div>
+
+            <div class="matrix-stage">
+              <div class="matrix-box">
+                <div class="matrix-label" id="matrixALabel">Matrix A (2×2)</div>
+                <div class="matrix-grid" id="matrixA"></div>
+              </div>
+
+              <div class="matrix-op-symbol" id="matrixSymbol">+</div>
+
+              <div class="matrix-box" id="matrixBWrap">
+                <div class="matrix-label" id="matrixBLabel">Matrix B (2×2)</div>
+                <div class="matrix-grid" id="matrixB"></div>
+              </div>
+
+              <div class="matrix-op-symbol" id="matrixEq">=</div>
+
+              <div class="matrix-box matrix-result-box">
+                <div class="matrix-label" id="matrixResultLabel">Result (A + B)</div>
+                <div class="matrix-grid result-grid" id="matrixResult" aria-live="polite"></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- JOURNEY / TIMELINE -->
+    <section class="section" id="journey">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span>04 — MILESTONES</span></div>
+          <h2 class="section-title">The journey so far.</h2>
+          <p class="section-desc">Key milestones from academics, hackathons, and verified recognitions.</p>
+        </div>
+
+        <div class="timeline">
+          <article class="surface-card timeline-item reveal">
+            <time class="tl-time">NOW</time>
+            <div class="tl-body">
+              <h3>Diploma in AI &amp; ML</h3>
+              <p>First-year student at Government Institute of Electronics, Secunderabad, building a strong base in programming and AI/ML.</p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-item reveal">
+            <time class="tl-time">2026</time>
+            <div class="tl-body">
+              <h3>AI for Development Hackathon</h3>
+              <p>Participated in the AI for Development Hackathon 2026, hosted by Code Miners at GIOE (06/07/26).</p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-item reveal">
+            <time class="tl-time">3+ EVENTS</time>
+            <div class="tl-body">
+              <h3>Hackathon Participation</h3>
+              <p>Participated in more than three hackathons, gaining exposure to collaborative problem-solving and rapid ideation.</p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-item reveal">
+            <time class="tl-time">2022–23</time>
+            <div class="tl-body">
+              <h3>Quest Talent Search Olympiad</h3>
+              <p>Received both Certificate of Merit (Leaders) and Certificate of Achievement (Scholars) in Class VII at Krishnaveni Talent School, Manikonda.</p>
+            </div>
+          </article>
+
+          <article class="surface-card timeline-item reveal">
+            <time class="tl-time">09-10-2025</time>
+            <div class="tl-body">
+              <h3>Outstanding Performance — Vedantu</h3>
+              <p>Recognized by Vedantu Learning Centre (Madhapur, Hyderabad) with an Outstanding Performance certificate in MVSAT.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CERTIFICATES -->
+    <section class="section" id="awards">
+      <div class="wrap">
+        <div class="section-head reveal">
+          <div class="eyebrow"><span class="eyebrow-line"></span><span>05 — VERIFIED RECOGNITION</span></div>
+          <h2 class="section-title">Certificates &amp; awards.</h2>
+          <p class="section-desc">
+            Original certificates provided for this portfolio—cropped, perspective-corrected, and enhanced for clarity. Select any certificate to inspect in full screen.
+          </p>
+        </div>
+
+        <div class="certs-grid">
+          <article class="surface-card cert-card reveal" tabindex="0" role="button" data-index="0" data-full="assets/ai-development-hackathon.jpg" data-title="AI for Development Hackathon 2026" data-sub="Certificate of Participation · Code Miners · GIOE · 06/07/26">
+            <div class="cert-frame">
+              <img src="assets/ai-development-hackathon.jpg" alt="AI for Development Hackathon 2026 certificate" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <span class="cert-badge">2026 · HACKATHON</span>
+              <h3>AI for Development Hackathon 2026</h3>
+              <p>Code Miners · Government Institute of Electronics</p>
+              <span class="cert-cta">Inspect Full Certificate ↗</span>
+            </div>
+          </article>
+
+          <article class="surface-card cert-card reveal" tabindex="0" role="button" data-index="1" data-full="assets/vedantu-performance.jpg" data-title="Certificate of Outstanding Performance" data-sub="Vedantu Learning Centre · MVSAT · 09-10-2025">
+            <div class="cert-frame">
+              <img src="assets/vedantu-performance.jpg" alt="Vedantu Outstanding Performance certificate" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <span class="cert-badge">2025 · MERIT</span>
+              <h3>Outstanding Performance (MVSAT)</h3>
+              <p>Vedantu Learning Centre · Madhapur, Hyderabad</p>
+              <span class="cert-cta">Inspect Full Certificate ↗</span>
+            </div>
+          </article>
+
+          <article class="surface-card cert-card reveal" tabindex="0" role="button" data-index="2" data-full="assets/quest-merit.jpg" data-title="Certificate of Merit — Quest Olympiad" data-sub="Quest Talent Search Olympiad (Leaders) · Class VII · 2022–23">
+            <div class="cert-frame">
+              <img src="assets/quest-merit.jpg" alt="Quest Talent Search Olympiad Certificate of Merit" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <span class="cert-badge">2022–23 · OLYMPIAD</span>
+              <h3>Certificate of Merit (Leaders)</h3>
+              <p>Quest Talent Search Olympiad · Class VII</p>
+              <span class="cert-cta">Inspect Full Certificate ↗</span>
+            </div>
+          </article>
+
+          <article class="surface-card cert-card reveal" tabindex="0" role="button" data-index="3" data-full="assets/quest-achievement.jpg" data-title="Certificate of Achievement — Quest Olympiad" data-sub="Quest Talent Search Olympiad (Scholars) · Class VII · 2022–23">
+            <div class="cert-frame">
+              <img src="assets/quest-achievement.jpg" alt="Quest Talent Search Olympiad Certificate of Achievement" loading="lazy">
+            </div>
+            <div class="cert-info">
+              <span class="cert-badge">2022–23 · OLYMPIAD</span>
+              <h3>Certificate of Achievement (Scholars)</h3>
+              <p>Quest Talent Search Olympiad · Class VII</p>
+              <span class="cert-cta">Inspect Full Certificate ↗</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <div class="surface-card contact-shell reveal">
+          <div class="contact-main">
+            <div class="eyebrow"><span class="eyebrow-line"></span><span>06 — START A CONVERSATION</span></div>
+            <h2 class="section-title">Have an idea?<br>Let's connect.</h2>
+            <p class="section-desc">
+              Interested in technology, student projects, AI/ML, or collaborative learning? Reach out and let's exchange ideas.
+            </p>
+
+            <div class="contact-actions">
+              <span class="phone-pill" aria-label="Contact email placeholder">
+                <span>✉</span>
+                <span>[Add professional email]</span>
+              </span>
+              <button class="btn btn-ghost" id="copyIntroBtn" type="button">Copy Quick Intro</button>
+              <a class="btn btn-ghost" href="#home">Back to Top ↑</a>
+            </div>
+
+            <p class="privacy-note">
+              Direct phone number omitted for public privacy. Add your dedicated email, GitHub, or LinkedIn links before publishing.
+            </p>
+          </div>
+
+          <div class="contact-placeholders" aria-label="Optional links to add later">
+            <div class="placeholder-title">Optional Links (Placeholders)</div>
+            <div class="placeholder-row">
+              <span>Email</span>
+              <code>[Add professional email]</code>
+            </div>
+            <div class="placeholder-row">
+              <span>GitHub</span>
+              <code>[Add github.com/username]</code>
+            </div>
+            <div class="placeholder-row">
+              <span>LinkedIn</span>
+              <code>[Add linkedin.com/in/username]</code>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span>© <span id="year"></span> B. Akshay · Personal Portfolio</span>
+      <span>Built with curiosity, discipline &amp; code.</span>
+    </div>
+  </footer>
+
+  <!-- Mobile One-Handed Quick Dock -->
+  <nav class="mobile-dock" aria-label="Quick section dock">
+    <a href="#home" data-dock="home">Home</a>
+    <a href="#work" data-dock="work">Projects</a>
+    <a href="#awards" data-dock="awards">Awards</a>
+    <a href="#contact" data-dock="contact">Contact</a>
+  </nav>
+
+  <!-- Quick-Jump Command Palette -->
+  <div class="cmd-modal" id="cmdModal" role="dialog" aria-modal="true" aria-label="Quick jump menu" hidden>
+    <div class="cmd-backdrop" id="cmdBackdrop"></div>
+    <div class="cmd-box">
+      <input type="text" id="cmdInput" placeholder="Jump to section, simulator, or certificate..." aria-label="Filter quick actions">
+      <div class="cmd-list" id="cmdList"></div>
+    </div>
+  </div>
+
+  <!-- Pro Certificate Lightbox Modal -->
+  <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-labelledby="lbTitle" hidden>
+    <div class="lightbox-backdrop" id="lbBackdrop"></div>
+    <div class="lightbox-content">
+      <div class="lightbox-top">
+        <div>
+          <h3 id="lbTitle">Certificate</h3>
+          <p id="lbSub"></p>
+        </div>
+        <div class="lightbox-controls">
+          <a class="lb-btn" id="lbDownload" href="" download>Download</a>
+          <button class="lb-btn" id="lbZoom" type="button">Zoom</button>
+          <button class="lb-btn lb-close" id="lbClose" type="button" aria-label="Close certificate">✕</button>
+        </div>
+      </div>
+
+      <div class="lightbox-stage" id="lbStage">
+        <button class="lb-nav lb-prev" id="lbPrev" type="button" aria-label="Previous certificate">‹</button>
+        <img id="lbImg" src="" alt="Enlarged certificate">
+        <button class="lb-nav lb-next" id="lbNext" type="button" aria-label="Next certificate">›</button>
+      </div>
+
+      <div class="lightbox-counter" id="lbCounter">1 / 4</div>
+    </div>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="js/background.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
